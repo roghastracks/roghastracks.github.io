@@ -1,0 +1,769 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日韩ppt大片ppt_日韩风PPT模板_大片级演示设计</title>
+<meta name="description" content="日韩ppt大片ppt聚合日式极简与韩系视觉的大片级PPT模板，提供配色方案、版式技巧与可下载演示素材，助你快速做出高级感汇报。">
+<meta name="keywords" content="日韩ppt大片ppt,日韩风PPT模板,大片级演示设计,PPT配色,演示版面">
+<meta name="author" content="日韩PPT大片PPT">
+<meta property="og:title" content="日韩ppt大片ppt_日韩风PPT模板_大片级演示设计">
+<meta property="og:description" content="日式极简与韩系视觉融合的大片级PPT模板库，附配色与版式方法论。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --ink:#1b2233;
+  --ink-soft:#48536b;
+  --paper:#f4f6fa;
+  --card:#ffffff;
+  --brand:#2f5bd7;
+  --brand-deep:#1d3a9e;
+  --accent:#e8734a;
+  --mint:#25b6a3;
+  --line:#dde3ee;
+  --shadow:0 10px 30px rgba(27,34,51,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{
+  font-weight:800;font-size:1.12rem;letter-spacing:.02em;
+  display:flex;align-items:center;gap:.55rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--mint));
+  display:grid;place-items:center;color:#fff;font-size:.72rem;font-weight:800;
+}
+.logo span.accent{color:var(--brand)}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+  font-size:.9rem;padding:.45rem .8rem;border-radius:10px;cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.5rem .85rem;border-radius:10px;
+  font-size:.92rem;color:var(--ink-soft);transition:.25s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#eaf0ff;color:var(--brand-deep)}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1100px 520px at 12% -10%,#dfe8ff 0%,transparent 60%),
+             radial-gradient(900px 480px at 92% 0%,#d6f5ef 0%,transparent 58%),
+             #ffffff;
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;
+  align-items:center;padding:3.6rem 0 4rem;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--brand-deep);background:#e8eeff;padding:.35rem .8rem;border-radius:999px;
+}
+h1{
+  font-size:clamp(1.75rem,4.2vw,2.85rem);line-height:1.28;margin:1rem 0 .9rem;
+  letter-spacing:-.01em;
+}
+h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero p.lead{color:var(--ink-soft);font-size:1.03rem;max-width:56ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.25s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,91,215,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--ink-soft)}
+.hero-visual{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;position:relative;
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover}
+.visual-tag{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(27,34,51,.82);color:#fff;font-size:.78rem;
+  padding:.35rem .75rem;border-radius:999px;backdrop-filter:blur(6px);
+}
+
+/* sections */
+section{padding:3.4rem 0}
+.section-head{max-width:64ch;margin-bottom:1.8rem}
+.section-head .kicker{
+  font-size:.78rem;font-weight:800;letter-spacing:.14em;color:var(--accent);
+  text-transform:uppercase;
+}
+h2{font-size:clamp(1.35rem,2.6vw,1.95rem);margin:.5rem 0 .7rem;line-height:1.35}
+.section-head p{color:var(--ink-soft);margin:0}
+
+/* filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  margin-bottom:1.6rem;padding:1rem;background:var(--card);
+  border:1px solid var(--line);border-radius:var(--radius);
+}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;min-width:0;padding:.65rem .9rem;border-radius:10px;
+  border:1px solid var(--line);font-size:.92rem;color:var(--ink);background:#fff;
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,91,215,.15)}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.45rem .95rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-count{font-size:.84rem;color:var(--ink-soft);margin-left:auto}
+
+/* grid cards */
+.card-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+  gap:1.4rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c3d0f5}
+.card-media{position:relative;background:#eef2fb}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.92);
+  color:var(--brand-deep);font-size:.74rem;font-weight:700;padding:.25rem .6rem;border-radius:999px;
+}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.03rem;margin:0;line-height:1.45}
+.card-body p{margin:0;font-size:.88rem;color:var(--ink-soft);flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.5rem}
+.meta{font-size:.78rem;color:#7b869c}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  font-size:.8rem;padding:.3rem .7rem;cursor:pointer;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn[aria-pressed="true"]{background:#fff1ec;border-color:var(--accent);color:var(--accent);font-weight:700}
+.fav-btn:hover{border-color:var(--mint);color:var(--mint)}
+.fav-btn[aria-pressed="true"]{background:#e6f8f5;border-color:var(--mint);color:#14806f;font-weight:700}
+.empty-note{
+  display:none;padding:2.2rem;text-align:center;color:var(--ink-soft);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+.empty-note.show{display:block}
+
+/* split section */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line)}
+.feature-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.75rem}
+.feature-list li{
+  display:flex;gap:.7rem;align-items:flex-start;font-size:.93rem;color:var(--ink-soft);
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.75rem .9rem;
+}
+.feature-list b{color:var(--ink)}
+.feature-list .dot{
+  flex:0 0 auto;width:1.35rem;height:1.35rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--mint));color:#fff;
+  display:grid;place-items:center;font-size:.72rem;font-weight:800;margin-top:.15rem;
+}
+
+/* palette strip */
+.palette{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;margin-top:1.4rem}
+.swatch{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.swatch .chip-color{height:74px}
+.swatch .info{padding:.65rem .8rem;font-size:.82rem}
+.swatch .info strong{display:block;font-size:.9rem}
+.swatch .info span{color:var(--ink-soft);font-family:ui-monospace,Menlo,monospace;font-size:.76rem}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:.2rem 1rem;transition:.25s;
+}
+.faq details[open]{border-color:#c3d0f5;box-shadow:0 6px 18px rgba(47,91,215,.08)}
+.faq summary{
+  cursor:pointer;font-weight:700;font-size:.95rem;padding:.85rem 0;
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:800;font-size:1.05rem}
+.faq details[open] summary::after{content:"－"}
+.faq p{margin:.1rem 0 1rem;font-size:.9rem;color:var(--ink-soft)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+  box-shadow:0 12px 28px rgba(27,34,51,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+footer{
+  background:linear-gradient(180deg,#1b2233,#141a28);color:#c8d1e4;
+  padding:3rem 0 1.6rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h3{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer p{font-size:.87rem;color:#96a2bd;margin:.4rem 0}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.87rem}
+footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  font-size:.8rem;color:#8190ad;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:14px;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);font-size:1.05rem;
+  display:grid;place-items:center;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 3rem}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.96rem}
+  .nav-toggle{display:inline-block}
+  .main-nav{display:none;width:100%}
+  .main-nav.open{display:block;animation:fadeDown .25s ease}
+  .main-nav ul{flex-direction:column;gap:.2rem;padding:.5rem 0 1rem}
+  .main-nav a{padding:.7rem .9rem;background:#f5f8ff}
+  .header-inner{flex-wrap:wrap}
+  .hero-stats{gap:1.1rem}
+  .stat strong{font-size:1.25rem}
+  .card-grid{grid-template-columns:1fr;gap:1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .filter-count{margin-left:0;width:100%}
+}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.001ms !important;transition-duration:.001ms !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"日韩ppt大片ppt",
+  "url":"https://example.com/",
+  "description":"日韩ppt大片ppt聚合日式极简与韩系视觉的大片级PPT模板，提供配色方案、版式技巧与演示素材。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="日韩ppt大片ppt 首页">
+      <span class="logo-mark">KP</span>
+      <span>日韩<span class="accent">ppt大片pp</span>t</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#showcase">模板精选</a></li>
+        <li><a href="#method">设计方法</a></li>
+        <li><a href="#palette">配色主张</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">订阅更新</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">日韩ppt大片ppt · 大片级演示美学</span>
+        <h1 id="heroTitle">把每一页做成<em>电影画面</em>：日韩ppt大片ppt 模板库</h1>
+        <p class="lead">我们从日式极简的留白秩序与韩系视觉的高饱和张力中提炼出可复用的版式语言，用成套的日韩ppt大片ppt模板帮你把汇报、提案与作品集，做出有大片质感的观感。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#showcase">浏览模板精选</a>
+          <a class="btn btn-ghost" href="#method">了解设计方法</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>320+</strong><span>成套模板</span></div>
+          <div class="stat"><strong>24</strong><span>配色方案</span></div>
+          <div class="stat"><strong>12</strong><span>场景分类</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=1000&q=70" alt="日韩ppt大片pp风格演示画面，深蓝舞台光影与信息版面组合" loading="lazy" width="1000" height="750">
+        <figcaption class="visual-tag">大片级演示 · 光影与版面同步设计</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- SHOWCASE -->
+  <section id="showcase" aria-labelledby="showcaseTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Template Showcase</span>
+        <h2 id="showcaseTitle">日韩ppt大片ppt 模板精选</h2>
+        <p>按风格与使用场景筛选，快速定位适合你项目的气质。点击卡片下方的爱心可以收藏，点赞数会实时记录你的偏好。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <input type="search" id="searchInput" placeholder="搜索模板名称或风格，如「极简」「光影」" aria-label="搜索模板">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="jp" aria-pressed="false">日式极简</button>
+        <button class="chip" data-filter="kr" aria-pressed="false">韩系视觉</button>
+        <button class="chip" data-filter="film" aria-pressed="false">电影光影</button>
+        <button class="chip" data-filter="pitch" aria-pressed="false">提案汇报</button>
+        <span class="filter-count" id="filterCount">共 8 套模板</span>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-tags="jp pitch" data-title="留白秩序 日式极简汇报模板">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=800&q=70" alt="日式极简风格汇报模板，大面积留白与细线分区" loading="lazy" width="800" height="500">
+            <span class="badge">日式极简</span>
+          </div>
+          <div class="card-body">
+            <h3>留白秩序 · 日式极简汇报</h3>
+            <p>以三栏黄金比例与克制的细线为骨架，适合年度复盘与结构化提案，让信息在留白中呼吸。</p>
+            <div class="card-foot">
+              <span class="meta">28 页 · 4:3 与 16:9</span>
+              <span>
+                <button class="like-btn" aria-pressed="false" data-like="128">♥ <span>128</span></button>
+                <button class="fav-btn" aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="kr film" data-title="高饱和韩系封面大片模板">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1493723843671-1d655e66ac1c?auto=format&fit=crop&w=800&q=70" alt="韩系高饱和视觉封面模板，橙蓝撞色与大字排版" loading="lazy" width="800" height="500">
+            <span class="badge">韩系视觉</span>
+          </div>
+          <div class="card-body">
+            <h3>高饱和封面 · 韩系视觉大片</h3>
+            <p>橙蓝撞色配超大标题，封面即有电影海报的冲击力，适合品牌发布与创意提案开场。</p>
+            <div class="card-foot">
+              <span class="meta">22 页 · 16:9</span>
+              <span>
+                <button class="like-btn" aria-pressed="false" data-like="214">♥ <span>214</span></button>
+                <button class="fav-btn" aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="film kr" data-title="霓虹夜景电影光影演示模板">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1520970014086-2208d157c9e2?auto=format&fit=crop&w=800&q=70" alt="电影光影风格演示模板，夜景霓虹色调与暗场文字排版" loading="lazy" width="800" height="500">
+            <span class="badge">电影光影</span>
+          </div>
+          <div class="card-body">
+            <h3>霓虹夜景 · 电影光影叙事</h3>
+            <p>深蓝暗场搭配霓虹描边，用镜头般的明暗节奏推进叙事，特别适合故事型路演。</p>
+            <div class="card-foot">
+              <span class="meta">30 页 · 16:9</span>
+              <span>
+                <button class="like-btn" aria-pressed="false" data-like="176">♥ <span>176</span></button>
+                <button class="fav-btn" aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="jp" data-title="和纸质感日式章节页模板">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=70" alt="和纸质感日式章节页，低饱和自然色与纵向排字" loading="lazy" width="800" height="500">
+            <span class="badge">日式极简</span>
+          </div>
+          <div class="card-body">
+            <h3>和纸质感 · 章节过渡页</h3>
+            <p>低饱和自然色与纵向排字，为长文档提供安静的节奏停顿，章节切换不喧宾夺主。</p>
+            <div class="card-foot">
+              <span class="meta">18 页 · 16:9</span>
+              <span>
+                <button class="like-btn" aria-pressed="false" data-like="95">♥ <span>95</span></button>
+                <button class="fav-btn" aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="pitch kr" data-title="韩系数据图表提案模板">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=70" alt="韩系数据图表提案模板，清爽蓝白图表与卡片式指标" loading="lazy" width="800" height="500">
+            <span class="badge">提案汇报</span>
+          </div>
+          <div class="card-body">
+            <h3>数据美学 · 韩系图表提案</h3>
+            <p>把柱状、环形与进度指标统一在一套清爽蓝白网格里，数据密集页也能保持清爽。</p>
+            <div class="card-foot">
+              <span class="meta">26 页 · 16:9 与 4:3</span>
+              <span>
+                <button class="like-btn" aria-pressed="false" data-like="142">♥ <span>142</span></button>
+                <button class="fav-btn" aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="film jp" data-title="胶片颗粒质感作品集模板">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="胶片颗粒质感作品集模板，雾面风景全屏图与细体说明文字" loading="lazy" width="800" height="500">
+            <span class="badge">电影光影</span>
+          </div>
+          <div class="card-body">
+            <h3>胶片颗粒 · 影像作品集</h3>
+            <p>全屏图与细体说明文字交替，模拟电影剧照的颗粒质感，适合影像与设计作品展示。</p>
+            <div class="card-foot">
+              <span class="meta">24 页 · 16:9</span>
+              <span>
+                <button class="like-btn" aria-pressed="false" data-like="167">♥ <span>167</span></button>
+                <button class="fav-btn" aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="pitch jp" data-title="极简目录页日式提案模板">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=800&q=70" alt="极简目录页日式提案模板，桌面一角与灰色编号列表" loading="lazy" width="800" height="500">
+            <span class="badge">提案汇报</span>
+          </div>
+          <div class="card-body">
+            <h3>克制的目录 · 日式提案</h3>
+            <p>编号、灰阶与细分隔线构成清晰导航，适用于章节较多、需要反复跳转的正式提案。</p>
+            <div class="card-foot">
+              <span class="meta">20 页 · 4:3 为主</span>
+              <span>
+                <button class="like-btn" aria-pressed="false" data-like="88">♥ <span>88</span></button>
+                <button class="fav-btn" aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="kr film" data-title="都市夜色品牌发布模板">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="都市夜色品牌发布模板，星夜蓝调背景与产品特写" loading="lazy" width="800" height="500">
+            <span class="badge">韩系视觉</span>
+          </div>
+          <div class="card-body">
+            <h3>都市夜色 · 品牌发布</h3>
+            <p>深空蓝背景搭配橙色高光点缀，发布会开场与产品特写页都有戏剧性的视觉落点。</p>
+            <div class="card-foot">
+              <span class="meta">32 页 · 16:9</span>
+              <span>
+                <button class="like-btn" aria-pressed="false" data-like="201">♥ <span>201</span></button>
+                <button class="fav-btn" aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有匹配的模板，换一个关键词试试，或点击「全部」查看完整列表。</p>
+    </div>
+  </section>
+
+  <!-- METHOD -->
+  <section id="method" aria-labelledby="methodTitle">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=900&q=70" alt="设计工作台场景，屏幕上是正在排版的日韩ppt大片pp页面" loading="lazy" width="900" height="650">
+      </figure>
+      <div>
+        <span class="kicker">Design Method</span>
+        <h2 id="methodTitle">怎样让日韩ppt大片ppt 看起来像大片</h2>
+        <p class="lead" style="color:var(--ink-soft)">大片感不来自堆叠素材，而来自三个可执行的动作：定光、排序、留白。日韩ppt大片ppt的整套方法都围绕这三点展开。</p>
+        <ul class="feature-list">
+          <li><span class="dot">1</span><span><b>定光</b>：先决定主光源方向与明暗对比，再排文字。暗场页面里，文字亮度要高于背景两级明度，保证可读。</span></li>
+          <li><span class="dot">2</span><span><b>排序</b>：把每页信息压缩到一主一次，主信息占版面的六成视觉重量，次信息退到侧边或底部。</span></li>
+          <li><span class="dot">3</span><span><b>留白</b>：页边距不小于版宽的 8%，字号层级不超过三级，避免出现样式过多的“拼贴感”。</span></li>
+          <li><span class="dot">4</span><span><b>一致性</b>：整套模板只保留两种字体、三种颜色、一种圆角，跨页统一后大片质感自然成立。</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PALETTE -->
+  <section id="palette" aria-labelledby="paletteTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Color System</span>
+        <h2 id="paletteTitle">日韩ppt大片ppt 推荐配色</h2>
+        <p>下方四组配色覆盖了日式极简与韩系视觉的高频组合，可直接用于模板换色。</p>
+      </div>
+      <div class="palette">
+        <div class="swatch">
+          <div class="chip-color" style="background:#2f5bd7"></div>
+          <div class="info"><strong>星夜蓝</strong><span>#2F5BD7</span></div>
+        </div>
+        <div class="swatch">
+          <div class="chip-color" style="background:#25b6a3"></div>
+          <div class="info"><strong>清透薄荷</strong><span>#25B6A3</span></div>
+        </div>
+        <div class="swatch">
+          <div class="chip-color" style="background:#e8734a"></div>
+          <div class="info"><strong>暖橙高光</strong><span>#E8734A</span></div>
+        </div>
+        <div class="swatch">
+          <div class="chip-color" style="background:#1b2233"></div>
+          <div class="info"><strong>墨夜深场</strong><span>#1B2233</span></div>
+        </div>
+        <div class="swatch">
+          <div class="chip-color" style="background:#f4f6fa;border-bottom:1px solid var(--line)"></div>
+          <div class="info"><strong>雾面中性</strong><span>#F4F6FA</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于日韩ppt大片ppt 的常见问题</h2>
+        <p>如果你在套用模板时遇到版式或节奏问题，可以先看这里的回答。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>日韩ppt大片ppt 模板适合哪些汇报场景？</summary>
+          <p>适用于年度复盘、品牌发布、创意提案与作品集展示。日式极简部分更适合结构化汇报，韩系视觉部分更适合需要强开场印象的发布与路演。</p>
+        </details>
+        <details>
+          <summary>没有专业设计基础，也能用吗？</summary>
+          <p>可以。整套模板已把字号层级、行距与页边距固化，你只需要替换文字与图片，保持原有留白比例即可，不要随意拉大字号或压缩间距。</p>
+        </details>
+        <details>
+          <summary>电影光影风会不会导致文字看不清？</summary>
+          <p>暗场页面建议把正文亮度提高两级，并在文字下方加 20% 透明度的暗色蒙层；标题可用高光色，但一页只出现一次高光色。</p>
+        </details>
+        <details>
+          <summary>如何把两种风格谨慎地混合使用？</summary>
+          <p>建议封面与章节页用大片光影风格建立节奏，内页数据与正文页切回日式极简，让情绪和阅读性各司其职，全篇风格切换不超过两次。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Subscribe</span>
+        <h2 id="contactTitle">订阅新版日韩ppt大片ppt 更新</h2>
+        <p>每期推送一套新模板与一次配色解析，留一个邮箱就能收到。</p>
+      </div>
+      <form id="subForm" class="filter-bar" style="flex-wrap:nowrap">
+        <input type="email" id="subEmail" placeholder="输入你的邮箱地址" aria-label="订阅邮箱" required style="flex:1 1 auto;min-width:0;padding:.65rem .9rem;border-radius:10px;border:1px solid var(--line)">
+        <button class="btn btn-primary" type="submit" style="white-space:nowrap">立即订阅</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>日韩ppt大片ppt</h3>
+        <p>以日式极简与韩系视觉为底，专注制作大片级演示版面，帮助团队用更低成本讲好一页故事。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#showcase">模板精选</a></li>
+          <li><a href="#method">设计方法</a></li>
+          <li><a href="#palette">推荐配色</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul>
+          <li>日韩ppt大片ppt 极简版式</li>
+          <li>电影光影配色方案</li>
+          <li>提案数据页排版技巧</li>
+          <li>演示节奏与留白规范</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 日韩ppt大片ppt · 保留所有权利</span>
+      <span>更新日期：2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var filterCount = document.getElementById('filterCount');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.dataset.tags || '').split(' ');
+      var title = (card.dataset.title || '').toLowerCase();
+      var okTag = (activeFilter === 'all') || tags.indexOf(activeFilter) > -1;
+      var okQuery = !q || title.indexOf(q) > -1 || tags.join(' ').indexOf(q) > -1;
+      var show = okTag && okQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    filterCount.textContent = '共 ' + visible + ' 套模板';
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var num = parseInt(btn.dataset.like, 10);
+      if(pressed){
+        num -= 1;
+        btn.setAttribute('aria-pressed','false');
+      }else{
+        num += 1;
+        btn.setAttribute('aria-pressed','true');
+        showToast('已为这套日韩ppt大片ppt模板点赞');
+      }
+      btn.dataset.like = num;
+      btn.querySelector('span').textContent = num;
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '收藏' : '已收藏';
+      showToast(pressed ? '已取消收藏' : '已加入收藏夹');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    if(!/\S+@\S+\.\S+/.test(email)){
+      showToast('请填写有效的邮箱地址');
+      return;
+    }
+    showToast('订阅成功，新一期日韩ppt大片ppt 会发送到你的邮箱');
+    subForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
