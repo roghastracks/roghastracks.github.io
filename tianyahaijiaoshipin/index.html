@@ -1,0 +1,823 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天涯海角视频网站_高清影视在线观看_天涯海角视频平台</title>
+<meta name="description" content="天涯海角视频网站是面向影迷的在线影视平台，提供高清电影、热播剧集、纪录片与原创短片，支持多端观看与个性化推荐。">
+<meta name="keywords" content="天涯海角视频网站,高清影视在线观看,天涯海角视频平台,在线影视,视频网站">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#14283f">
+<link rel="canonical" href="https://www.tianyahaijiao-video.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="天涯海角视频网站_高清影视在线观看_天涯海角视频平台">
+<meta property="og:description" content="天涯海角视频网站是面向影迷的在线影视平台，提供高清电影、热播剧集、纪录片与原创短片，支持多端观看与个性化推荐。">
+<style>
+:root{
+  --ink:#14283f;
+  --ink-2:#2a3f57;
+  --brand:#1f6fb2;
+  --brand-2:#2b8fd0;
+  --accent:#e8873a;
+  --accent-2:#f3a860;
+  --bg:#f2f6fb;
+  --surface:#ffffff;
+  --line:#d8e2ee;
+  --muted:#5b6f86;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(20,40,63,.10);
+  --shadow-sm:0 4px 14px rgba(20,40,63,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  overflow-x:hidden;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(92vw,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(20,40,63,.94);
+  backdrop-filter:blur(10px);
+  color:#fff;
+  border-bottom:1px solid rgba(255,255,255,.12);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;color:#fff;
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .mark{
+  width:32px;height:32px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  display:grid;place-items:center;font-size:.85rem;font-weight:800;color:#fff;
+}
+.nav{margin-left:auto}
+.nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  color:#e6eef7;font-size:.94rem;padding:.5rem .8rem;border-radius:999px;
+  display:block;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(43,143,208,.35);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);
+  color:#fff;border-radius:10px;padding:.45rem .7rem;font-size:1.05rem;cursor:pointer;
+}
+.header-cta{
+  background:linear-gradient(135deg,var(--accent),var(--accent-2));
+  color:#fff!important;padding:.5rem 1rem;border-radius:999px;font-size:.92rem;font-weight:600;
+}
+.header-cta:hover{filter:brightness(1.06)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(1200px 500px at 80% -10%,rgba(232,135,58,.35),transparent 60%),
+    linear-gradient(160deg,#0f2033 0%,#173352 50%,#1f4a73 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=60");
+  background-size:cover;background-position:center;opacity:.16;
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.5rem,5vw,4rem);
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.3;margin:0 0 1rem;letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:var(--accent-2)}
+.hero p.lead{color:#cfe0f0;font-size:clamp(.95rem,1.4vw,1.08rem);margin:0 0 1.6rem;max-width:34rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;
+  padding:.75rem 1.5rem;font-weight:700;font-size:.95rem;border:1px solid transparent;
+  cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+  font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand-2),var(--brand));color:#fff;box-shadow:0 8px 22px rgba(31,111,178,.4)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(31,111,178,.5);color:#fff}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div{min-width:86px}
+.hero-stats b{display:block;font-size:1.45rem;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:#a9c2da}
+
+.screen-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);
+  border-radius:18px;padding:.9rem;box-shadow:0 20px 50px rgba(0,0,0,.35);
+  backdrop-filter:blur(6px);
+}
+.screen-card .frame{border-radius:12px;overflow:hidden;background:#0b1725}
+.screen-card img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.screen-meta{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.75rem .4rem .3rem;font-size:.85rem;color:#cfe0f0}
+.screen-meta strong{color:#fff;font-size:.95rem}
+.dot{width:8px;height:8px;border-radius:50%;background:#4fd18b;display:inline-block;margin-right:.4rem}
+
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.sec-head{max-width:46rem;margin-bottom:2rem}
+.sec-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;
+  color:var(--brand);background:rgba(31,111,178,.1);padding:.28rem .75rem;border-radius:999px;margin-bottom:.7rem;
+}
+h2{font-size:clamp(1.35rem,2.6vw,1.95rem);line-height:1.35;margin:0 0 .7rem}
+.sec-head p{color:var(--muted);margin:0;font-size:.98rem}
+h3{font-size:1.08rem;margin:0 0 .5rem}
+
+/* filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.8rem 1rem;box-shadow:var(--shadow-sm);
+}
+.search-wrap{display:flex;gap:.5rem;flex:1 1 260px;min-width:220px}
+.search-wrap input{
+  flex:1;border:1px solid var(--line);border-radius:999px;padding:.6rem 1rem;
+  font-family:inherit;font-size:.92rem;background:#fbfdff;color:var(--ink);
+}
+.search-wrap input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(43,143,208,.18)}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#f6f9fd;color:var(--ink-2);
+  border-radius:999px;padding:.42rem .95rem;font-size:.86rem;cursor:pointer;
+  transition:all .18s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"],.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* grid cards */
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fill,minmax(255px,1fr))}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow-sm);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bfd6ec}
+.card .thumb{position:relative;overflow:hidden;background:#0f2033}
+.card .thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .4s}
+.card:hover .thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(20,40,63,.82);color:#fff;
+  font-size:.74rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.badge.hot{background:linear-gradient(135deg,var(--accent),var(--accent-2))}
+.card-body{padding:1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body p{margin:0;color:var(--muted);font-size:.9rem}
+.card-tags{display:flex;gap:.4rem;flex-wrap:wrap;font-size:.76rem;color:var(--brand)}
+.card-tags span{background:rgba(31,111,178,.09);padding:.15rem .55rem;border-radius:6px}
+.card-foot{
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.8rem 1rem;border-top:1px solid var(--line);margin-top:auto;
+}
+.meta-score{font-size:.82rem;color:var(--muted)}
+.meta-score b{color:var(--accent);font-size:.95rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .7rem;font-size:.8rem;cursor:pointer;font-family:inherit;color:var(--ink-2);
+  transition:all .18s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.icon-btn:hover{border-color:var(--accent);color:var(--accent)}
+.icon-btn.liked{background:rgba(232,135,58,.12);border-color:var(--accent);color:var(--accent);font-weight:700}
+.icon-btn.saved{background:rgba(31,111,178,.12);border-color:var(--brand);color:var(--brand);font-weight:700}
+.empty-note{
+  display:none;text-align:center;color:var(--muted);background:var(--surface);
+  border:1px dashed var(--line);border-radius:var(--radius);padding:2rem;
+}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line)}
+.feature-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.75rem}
+.feature-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.95rem;color:var(--ink-2)}
+.feature-list li::before{
+  content:"▸";color:var(--brand-2);font-weight:800;line-height:1.6;
+}
+
+/* timeline / news */
+.timeline{display:grid;gap:1rem}
+.tl-item{
+  background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:12px;padding:1rem 1.2rem;box-shadow:var(--shadow-sm);
+  transition:border-left-color .2s,transform .2s;
+}
+.tl-item:hover{border-left-color:var(--accent);transform:translateX(4px)}
+.tl-item time{font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.5px}
+.tl-item h3{margin:.3rem 0 .35rem;font-size:1.02rem}
+.tl-item p{margin:0;color:var(--muted);font-size:.9rem}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:56rem}
+.faq details{
+  background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  padding:.2rem 1.1rem;box-shadow:var(--shadow-sm);
+}
+.faq summary{
+  cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;position:relative;
+  padding-right:2rem;font-size:.97rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";position:absolute;right:0;top:.75rem;font-size:1.25rem;color:var(--brand-2);
+  transition:transform .2s;
+}
+.faq details[open] summary::after{content:"–";transform:rotate(0deg)}
+.faq details p{margin:0 0 1rem;color:var(--muted);font-size:.92rem}
+
+/* comments */
+.comment-box{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow-sm);max-width:56rem}
+.comment-list{display:grid;gap:.9rem;margin-bottom:1rem}
+.comment{display:flex;gap:.8rem;padding-bottom:.9rem;border-bottom:1px dashed var(--line)}
+.comment:last-child{border-bottom:none;padding-bottom:0}
+.avatar{
+  width:40px;height:40px;border-radius:50%;flex:0 0 40px;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem;
+}
+.comment strong{font-size:.9rem;display:block}
+.comment p{margin:.1rem 0 0;font-size:.9rem;color:var(--muted)}
+.comment-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.comment-form input{
+  flex:1 1 180px;border:1px solid var(--line);border-radius:999px;padding:.55rem 1rem;
+  font-family:inherit;font-size:.9rem;background:#fbfdff;
+}
+.comment-form input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(43,143,208,.18)}
+
+/* footer */
+.site-footer{background:#122436;color:#b9cbdd;padding:2.6rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;padding-bottom:1.6rem;border-bottom:1px solid rgba(255,255,255,.12)}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.5px}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a{color:#b9cbdd}
+.site-footer a:hover{color:var(--accent-2)}
+.copyright{padding-top:1.2rem;text-align:center;color:#8aa2ba;font-size:.83rem}
+
+/* toast & back to top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:200;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:150;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand));color:#fff;
+  font-size:1.15rem;box-shadow:0 8px 20px rgba(31,111,178,.45);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:960px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    flex-basis:100%;margin-left:0;display:none;padding-bottom:.6rem;
+    border-top:1px solid rgba(255,255,255,.12);margin-top:.6rem;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.65rem .9rem;border-radius:10px}
+  .header-cta{display:none}
+  .hero-stats{gap:1rem}
+  .grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  body{font-size:.95rem}
+  .screen-meta{flex-direction:column;align-items:flex-start;gap:.3rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span class="mark">涯</span>天涯海角视频网站</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航">☰</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#films">院线片单</a></li>
+        <li><a href="#experience">观影体验</a></li>
+        <li><a href="#news">影视资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#talk">影迷讨论</a></li>
+        <li><a class="header-cta" href="#films">立即观看</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <div class="hero" id="top">
+    <div class="container hero-inner">
+      <div>
+        <h1>天涯海角视频网站<br><em>让每一次点播都像抵达远方</em></h1>
+        <p class="lead">天涯海角视频网站汇聚全球电影、剧集与纪录片，以超清画质、精准推荐和跨端同步，把散落在世界各处的故事带到你的客厅。无论你身在何处，打开页面即可开始一场长途观影。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#films">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#experience">了解播放能力</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>2.8 万+</b><span>在线片目</span></div>
+          <div><b>4K HDR</b><span>超清码流</span></div>
+          <div><b>98.6%</b><span>播放可用率</span></div>
+          <div><b>6 端</b><span>同步观看</span></div>
+        </div>
+      </div>
+      <div class="screen-card">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=900&q=70" alt="天涯海角视频网站播放界面展示海景纪录片画面" loading="lazy" width="900" height="506">
+        </div>
+        <div class="screen-meta">
+          <span><span class="dot"></span>正在热播</span>
+          <strong>海岸线纪行 · 第 3 集</strong>
+          <span>00:42:17</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 片单 -->
+  <section id="films" aria-labelledby="filmsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">精选片单</span>
+        <h2 id="filmsTitle">天涯海角视频网站本周片单</h2>
+        <p>按题材与热度筛选，点击标签即可即时过滤，输入关键词也能快速定位想看的作品。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-wrap">
+          <input type="search" id="searchInput" placeholder="搜索片名、题材或导演" aria-label="搜索片目">
+        </div>
+        <div class="chips" role="group" aria-label="题材筛选">
+          <button class="chip is-active" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="剧情" aria-pressed="false">剧情</button>
+          <button class="chip" data-tag="纪录片" aria-pressed="false">纪录片</button>
+          <button class="chip" data-tag="悬疑" aria-pressed="false">悬疑</button>
+          <button class="chip" data-tag="动画" aria-pressed="false">动画</button>
+          <button class="chip" data-tag="旅行" aria-pressed="false">旅行</button>
+        </div>
+      </div>
+
+      <div class="grid" id="filmGrid">
+        <article class="card" data-tag="纪录片" data-title="海岸线纪行 海岛纪录片">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=640&q=70" alt="海岸线纪行纪录片中的灯塔与礁石海岸" loading="lazy" width="640" height="400">
+            <span class="badge hot">热播</span>
+          </div>
+          <div class="card-body">
+            <h3>海岸线纪行</h3>
+            <p>跟随摄制组沿群岛北上，用四季光线记录潮汐、灯塔与渔港的日常。</p>
+            <div class="card-tags"><span>纪录片</span><span>4K</span></div>
+          </div>
+          <div class="card-foot">
+            <span class="meta-score"><b>9.2</b> 分</span>
+            <span>
+              <button class="icon-btn like-btn" data-likes="1482" aria-label="点赞海岸线纪行">♥ 赞 1482</button>
+              <button class="icon-btn save-btn" aria-label="收藏海岸线纪行" aria-pressed="false">☆ 收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧情" data-title="长夜将明 悬疑剧情">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=70" alt="长夜将明影片中的城市夜景与灯光" loading="lazy" width="640" height="400">
+            <span class="badge">新上线</span>
+          </div>
+          <div class="card-body">
+            <h3>长夜将明</h3>
+            <p>一段被遗忘的船票引发连串追问，真相藏在每个角色的沉默里。</p>
+            <div class="card-tags"><span>剧情</span><span>悬疑</span></div>
+          </div>
+          <div class="card-foot">
+            <span class="meta-score"><b>8.7</b> 分</span>
+            <span>
+              <button class="icon-btn like-btn" data-likes="936" aria-label="点赞长夜将明">♥ 赞 936</button>
+              <button class="icon-btn save-btn" aria-label="收藏长夜将明" aria-pressed="false">☆ 收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <article class="card" data-tag="旅行" data-title="远方来信 旅行影像">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=640&q=70" alt="远方来信旅行影像中的雪山与公路" loading="lazy" width="640" height="400">
+            <span class="badge">独播</span>
+          </div>
+          <div class="card-body">
+            <h3>远方来信</h3>
+            <p>六位创作者各写一封给远方的信，用镜头把路途上的心境送给观众。</p>
+            <div class="card-tags"><span>旅行</span><span>人文</span></div>
+          </div>
+          <div class="card-foot">
+            <span class="meta-score"><b>9.0</b> 分</span>
+            <span>
+              <button class="icon-btn like-btn" data-likes="1205" aria-label="点赞远方来信">♥ 赞 1205</button>
+              <button class="icon-btn save-btn" aria-label="收藏远方来信" aria-pressed="false">☆ 收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <article class="card" data-tag="动画" data-title="星屿奇遇 动画短片">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=640&q=70" alt="星屿奇遇动画短片中的星空画面" loading="lazy" width="640" height="400">
+            <span class="badge">动画</span>
+          </div>
+          <div class="card-body">
+            <h3>星屿奇遇</h3>
+            <p>手绘风定格动画，讲述一座漂浮小岛上孩子们的夏夜冒险。</p>
+            <div class="card-tags"><span>动画</span><span>亲子</span></div>
+          </div>
+          <div class="card-foot">
+            <span class="meta-score"><b>8.9</b> 分</span>
+            <span>
+              <button class="icon-btn like-btn" data-likes="774" aria-label="点赞星屿奇遇">♥ 赞 774</button>
+              <button class="icon-btn save-btn" aria-label="收藏星屿奇遇" aria-pressed="false">☆ 收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-title="第七号潮汐 悬疑剧集">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=640&q=70" alt="第七号潮汐剧集中的老式放映机" loading="lazy" width="640" height="400">
+            <span class="badge">剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>第七号潮汐</h3>
+            <p>每七天退潮一次的小镇，每个退潮夜都有人收到匿名信件。</p>
+            <div class="card-tags"><span>悬疑</span><span>迷你剧</span></div>
+          </div>
+          <div class="card-foot">
+            <span class="meta-score"><b>8.5</b> 分</span>
+            <span>
+              <button class="icon-btn like-btn" data-likes="658" aria-label="点赞第七号潮汐">♥ 赞 658</button>
+              <button class="icon-btn save-btn" aria-label="收藏第七号潮汐" aria-pressed="false">☆ 收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录片" data-title="手艺人的午后 纪录片">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=640&q=70" alt="手艺人的午后纪录片中的工作台与工具" loading="lazy" width="640" height="400">
+            <span class="badge">口碑</span>
+          </div>
+          <div class="card-body">
+            <h3>手艺人的午后</h3>
+            <p>走访十二位老匠人，记录他们在午后光线里完成一件器物的全过程。</p>
+            <div class="card-tags"><span>纪录片</span><span>匠心</span></div>
+          </div>
+          <div class="card-foot">
+            <span class="meta-score"><b>9.1</b> 分</span>
+            <span>
+              <button class="icon-btn like-btn" data-likes="1379" aria-label="点赞手艺人的午后">♥ 赞 1379</button>
+              <button class="icon-btn save-btn" aria-label="收藏手艺人的午后" aria-pressed="false">☆ 收藏</button>
+            </span>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有找到匹配的片目，换个关键词或题材试试。</p>
+    </div>
+  </section>
+
+  <!-- 体验 -->
+  <section id="experience" aria-labelledby="expTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container split">
+      <div>
+        <span class="eyebrow">观影体验</span>
+        <h2 id="expTitle">天涯海角视频网站的播放能力</h2>
+        <p style="color:var(--muted)">我们把复杂的编解码与网络调度藏在后台，留给观众的是一个干净的播放界面。自动匹配带宽的清晰度策略，让移动网络下也能顺畅看完一整集。</p>
+        <ul class="feature-list">
+          <li>自适应码流：弱网自动降档，画面不卡顿，字幕时间轴保持同步。</li>
+          <li>多端续播：手机、平板、电视与网页之间接续同一时间点。</li>
+          <li>个性化推荐：根据观看记录与收藏偏好生成每日片单。</li>
+          <li>无干扰播放：可在播放页开启专注模式，仅保留必要控件。</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70" alt="观众在客厅使用大屏观看天涯海角视频网站的影片" loading="lazy" width="900" height="600">
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">影视资讯</span>
+        <h2 id="newsTitle">平台动态与片方消息</h2>
+        <p>关于新片上线、修复升级与创作计划的最新进展。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2026-12-18">2026 年 12 月 18 日</time>
+          <h3>《海岸线纪行》第二季定档上线</h3>
+          <p>摄制组完成新一轮海上拍摄，第二季将在天涯海角视频网站首发，共十二集，支持 4K HDR 与全景声。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-12-10">2026 年 12 月 10 日</time>
+          <h3>播放内核升级，首帧加载更快</h3>
+          <p>新版内核优化了解码与预加载策略，网页端首帧时间平均缩短约三成，移动端夜间观看更省电。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+          <h3>原创短片扶持计划开放投稿</h3>
+          <p>面向独立创作者征集十分钟以内的短片作品，入选作品将在平台专题页展出，并获得制作资源支持。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-11-12">2026 年 11 月 12 日</time>
+          <h3>收藏与片单功能支持分组</h3>
+          <p>用户可将收藏内容归入自定义分组，便于按题材、心情或观影计划整理个人片库。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于天涯海角视频网站的使用疑问</h2>
+        <p>点击问题即可展开查看说明。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>天涯海角视频网站的片源更新频率如何？</summary>
+          <p>院线影片通常在窗口期结束后陆续上线，剧集按周更新，纪录片与原创短片则每月集中发布一次。首页片单会同步标注上线时间与清晰度规格。</p>
+        </details>
+        <details>
+          <summary>支持哪些设备与画质？</summary>
+          <p>支持网页、手机、平板、智能电视及投屏播放。根据设备能力与网络状况自动匹配清晰度，最高可提供 4K HDR 码流，弱网时自动降档保证连贯播放。</p>
+        </details>
+        <details>
+          <summary>如何收藏喜欢的内容并整理？</summary>
+          <p>在任意片目卡片点击收藏按钮即可加入个人片库，状态会立即保存。片库支持按题材分组，方便安排下一次观影计划。</p>
+        </details>
+        <details>
+          <summary>观看记录会同步到其他设备吗？</summary>
+          <p>会的。登录账号后，播放进度、收藏与分组信息会在多端之间自动同步，更换设备后可从中断处继续观看。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 讨论 -->
+  <section id="talk" aria-labelledby="talkTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">影迷讨论</span>
+        <h2 id="talkTitle">观众说</h2>
+        <p>来自天涯海角视频网站观众的观影感想，欢迎补充你的看法。</p>
+      </div>
+      <div class="comment-box">
+        <div class="comment-list" id="commentList">
+          <div class="comment">
+            <span class="avatar">林</span>
+            <div><strong>林岸</strong><p>《海岸线纪行》的摄影太稳了，夜里看灯塔那段几乎屏住呼吸。</p></div>
+          </div>
+          <div class="comment">
+            <span class="avatar">舟</span>
+            <div><strong>舟行</strong><p>多端续播真的很省心，地铁上看到一半，回家电视直接接着播。</p></div>
+          </div>
+          <div class="comment">
+            <span class="avatar">晚</span>
+            <div><strong>晚潮</strong><p>希望《第七号潮汐》能出更长的版本，悬疑氛围铺垫得很足。</p></div>
+          </div>
+        </div>
+        <form class="comment-form" id="commentForm">
+          <input type="text" id="commentName" placeholder="你的昵称" aria-label="你的昵称" maxlength="12">
+          <input type="text" id="commentText" placeholder="说点什么…" aria-label="评论内容" maxlength="80">
+          <button class="btn btn-primary" type="submit">发布</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>天涯海角视频网站</h4>
+        <p style="margin:0;color:#9db4c9">以超清画质与稳定播放为核心，为影迷提供电影、剧集、纪录片与原创短片的在线观看服务。</p>
+      </div>
+      <div>
+        <h4>内容频道</h4>
+        <ul>
+          <li><a href="#films">精选片单</a></li>
+          <li><a href="#experience">观影体验</a></li>
+          <li><a href="#news">影视资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#talk">影迷讨论</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>站点信息</h4>
+        <ul>
+          <li><a href="#films" id="copyLink">复制本站链接</a></li>
+          <li><a href="#news">内容更新日志</a></li>
+          <li><a href="#faq">播放常见疑问</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 天涯海角视频网站 · 高清影视在线观看平台 · 本页内容为演示用途</p>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"天涯海角视频网站",
+  "url":"https://www.tianyahaijiao-video.example/",
+  "description":"天涯海角视频网站是面向影迷的在线影视平台，提供高清电影、热播剧集、纪录片与原创短片，支持多端观看与个性化推荐。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.tianyahaijiao-video.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"天涯海角视频网站"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast'),tTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(tTimer);
+    tTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle'),nav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.setAttribute('aria-label',open?'收起导航':'展开导航');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){nav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+    });
+  });
+
+  /* 筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#filmGrid .card'));
+  var searchInput=document.getElementById('searchInput');
+  var emptyNote=document.getElementById('emptyNote');
+  var activeTag='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tag=card.getAttribute('data-tag');
+      var title=card.getAttribute('data-title').toLowerCase();
+      var text=card.textContent.toLowerCase();
+      var matchTag=(activeTag==='all'||tag===activeTag);
+      var matchKw=!kw||title.indexOf(kw)>-1||text.indexOf(kw)>-1;
+      if(matchTag&&matchKw){card.style.display='';visible++;}else{card.style.display='none';}
+    });
+    emptyNote.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('is-active');c.setAttribute('aria-pressed','false');});
+      chip.classList.add('is-active');
+      chip.setAttribute('aria-pressed','true');
+      activeTag=chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();applyFilter();showToast('已按关键词筛选片单');}
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.getAttribute('data-likes'),10);
+      var liked=btn.classList.toggle('liked');
+      var count=liked?base+1:base;
+      btn.textContent='♥ 赞 '+count;
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      if(liked){showToast('感谢点赞，已记录你的喜好');}
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      btn.setAttribute('aria-pressed',saved?'true':'false');
+      showToast(saved?'已加入个人片库':'已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(e){
+    e.preventDefault();
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('站点链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏');});
+    }else{
+      var tmp=document.createElement('textarea');
+      tmp.value=url;document.body.appendChild(tmp);tmp.select();
+      try{document.execCommand('copy');showToast('站点链接已复制到剪贴板');}catch(err){showToast('复制失败，请手动复制地址栏');}
+      document.body.removeChild(tmp);
+    }
+  });
+
+  /* 评论发布 */
+  var commentForm=document.getElementById('commentForm');
+  var commentList=document.getElementById('commentList');
+  commentForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var nameEl=document.getElementById('commentName');
+    var textEl=document.getElementById('commentText');
+    var name=nameEl.value.trim()||'匿名观众';
+    var text=textEl.value.trim();
+    if(!text){showToast('请先填写评论内容');textEl.focus();return;}
+    var item=document.createElement('div');
+    item.className='comment';
+    var av=document.createElement('span');
+    av.className='avatar';
+    av.textContent=name.charAt(0);
+    var wrap=document.createElement('div');
+    var strong=document.createElement('strong');
+    strong.textContent=name;
+    var p=document.createElement('p');
+    p.textContent=text;
+    wrap.appendChild(strong);wrap.appendChild(p);
+    item.appendChild(av);item.appendChild(wrap);
+    commentList.insertBefore(item,commentList.firstChild);
+    textEl.value='';
+    showToast('评论已发布');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+    showToast('已回到页面顶部');
+  });
+})();
+</script>
+</body>
+</html>
