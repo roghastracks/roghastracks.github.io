@@ -1,0 +1,835 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>figam网页中文版_在线设计工具中文界面_协作原型与界面设计</title>
+<meta name="description" content="figam网页中文版是在线界面设计与协作原型工具的中文体验站，提供免费试用、汉化界面说明、团队协作流程与设计资源整理。">
+<meta name="keywords" content="figam网页中文版,figam中文版,figam在线设计,figam协作原型">
+<meta name="author" content="figam网页中文版">
+<meta property="og:title" content="figam网页中文版_在线设计工具中文界面_协作原型与界面设计">
+<meta property="og:description" content="figam网页中文版，浏览器中即可完成界面设计、原型连线与团队评审的中文体验站。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.figam-cn.example/">
+<style>
+:root{
+  --brand:#2f6bff;
+  --brand-deep:#1b3fb8;
+  --brand-soft:#eaf0ff;
+  --accent:#12c2a0;
+  --ink:#141a2b;
+  --ink-2:#3a4358;
+  --ink-3:#6b7488;
+  --line:#e2e7f2;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(23,40,90,.08);
+  --shadow-hover:0 18px 44px rgba(23,40,90,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.9);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.16rem;letter-spacing:.2px;color:var(--ink)}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+}
+nav.main-nav ul{list-style:none;display:flex;gap:1.5rem;margin:0;padding:0}
+nav.main-nav a{color:var(--ink-2);font-weight:600;font-size:.95rem;padding:.3rem 0;border-bottom:2px solid transparent;transition:.2s}
+nav.main-nav a:hover,nav.main-nav a.active{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+.nav-actions{display:flex;align-items:center;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:999px;padding:.66rem 1.35rem;font-weight:700;font-size:.93rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+  text-decoration:none;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,107,255,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:transparent;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none;transform:translateY(-2px)}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--line);background:#fff;border-radius:12px;align-items:center;justify-content:center}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink)}
+.burger span::before{top:-6px}
+.burger span::after{top:6px}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 480px at 78% -10%,#d9e4ff 0%,transparent 62%),linear-gradient(180deg,#f2f6ff,#f6f8fd);
+  padding:4.4rem 0 4rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  color:var(--brand-deep);border-radius:999px;padding:.35rem .9rem;font-size:.82rem;font-weight:700;box-shadow:var(--shadow)
+}
+h1{font-size:clamp(2rem,4.4vw,3.1rem);line-height:1.24;margin:1.1rem 0 .9rem;letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero p.lead{color:var(--ink-2);font-size:1.06rem;max-width:34em;margin:0 0 1.8rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.hero-stats{display:flex;gap:2.2rem;margin-top:2.2rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.55rem;color:var(--brand-deep);line-height:1.2}
+.hero-stats span{font-size:.86rem;color:var(--ink-3)}
+.hero-visual{position:relative}
+.hero-visual .frame{
+  background:#fff;border-radius:var(--radius);box-shadow:var(--shadow-hover);padding:.7rem;
+  border:1px solid var(--line);
+}
+.hero-visual .frame img{border-radius:12px}
+.badge-float{
+  position:absolute;background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:.6rem .9rem;font-size:.82rem;font-weight:700;color:var(--ink-2);box-shadow:var(--shadow);
+  display:flex;align-items:center;gap:.45rem;
+}
+.badge-float .dot{width:9px;height:9px;border-radius:50%;background:var(--accent)}
+.badge-a{bottom:-14px;left:-8px}
+.badge-b{top:-14px;right:10px}
+
+/* Section basic */
+section{padding:4.2rem 0}
+.section-head{max-width:44rem;margin-bottom:2.2rem}
+.section-head .tag{color:var(--accent);font-weight:800;font-size:.85rem;letter-spacing:1.5px;text-transform:uppercase}
+h2{font-size:clamp(1.5rem,2.8vw,2.1rem);line-height:1.35;margin:.5rem 0 .7rem}
+.section-head p{color:var(--ink-2);margin:0}
+h3{font-size:1.12rem;margin:0 0 .5rem}
+
+/* Feature cards */
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c9d6ff}
+.card .ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:1.2rem;
+  background:var(--brand-soft);color:var(--brand-deep);margin-bottom:.9rem;
+}
+.card p{color:var(--ink-2);margin:.2rem 0 0;font-size:.94rem}
+
+/* Filter + search */
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem}
+.tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.search-field{position:relative;flex:1 1 260px}
+.search-field input{
+  width:100%;padding:.78rem 1rem .78rem 2.7rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);font-size:.95rem;color:var(--ink);transition:.2s;
+}
+.search-field input:focus{background:#fff;border-color:var(--brand);box-shadow:0 0 0 4px rgba(47,107,255,.14);outline:none}
+.search-field::before{content:"🔍";position:absolute;left:1rem;top:50%;transform:translateY(-50%);font-size:.95rem;opacity:.65}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;
+  font-size:.88rem;font-weight:600;color:var(--ink-2);transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"],.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.res-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.res-item{
+  border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.res-item:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.res-item .thumb{aspect-ratio:16/10;overflow:hidden;background:#eef2fb}
+.res-item .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.res-item:hover .thumb img{transform:scale(1.05)}
+.res-item .body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.res-item .cat{font-size:.76rem;font-weight:800;color:var(--accent);letter-spacing:.6px}
+.res-item p{font-size:.9rem;color:var(--ink-2);margin:0}
+.res-item .meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--ink-3)}
+.like{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.3rem .75rem;font-size:.82rem;font-weight:700;color:var(--ink-2);transition:.18s;
+}
+.like:hover{border-color:#ffb3c1;color:#d83a5e}
+.like[aria-pressed="true"]{background:#ffe8ee;border-color:#ffb3c1;color:#d83a5e}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-3);padding:2.4rem 1rem;border:1px dashed var(--line);border-radius:16px}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:s}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.3rem;position:relative;
+}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  font-size:1.6rem;font-weight:800;color:var(--brand);opacity:.25;display:block;line-height:1;margin-bottom:.6rem;
+}
+.step h3{font-size:1.02rem}
+.step p{font-size:.9rem;color:var(--ink-2);margin:.3rem 0 0}
+
+/* Article / news */
+.news-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem}
+.news-main{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.news-main img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.news-main .pad{padding:1.6rem}
+.news-list{display:flex;flex-direction:column;gap:1rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.1rem 1.2rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.news-item:hover{transform:translateX(4px);box-shadow:var(--shadow)}
+.news-item time{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.4px}
+.news-item h3{font-size:1rem;margin:.3rem 0 .25rem}
+.news-item p{font-size:.88rem;color:var(--ink-2);margin:0}
+.news-meta{display:flex;gap:.8rem;align-items:center;font-size:.82rem;color:var(--ink-3);margin-top:.8rem;flex-wrap:wrap}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:56rem}
+details.q{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:0;overflow:hidden;
+}
+details.q summary{
+  list-style:none;cursor:pointer;padding:1.05rem 1.2rem;font-weight:700;display:flex;
+  align-items:center;justify-content:space-between;gap:1rem;
+}
+details.q summary::-webkit-details-marker{display:none}
+details.q summary::after{
+  content:"+";font-size:1.3rem;color:var(--brand);transition:transform .2s;line-height:1;
+}
+details.q[open] summary::after{content:"–"}
+details.q .a{padding:0 1.2rem 1.15rem;color:var(--ink-2);font-size:.94rem}
+details.q[open]{border-color:#c9d6ff;box-shadow:var(--shadow)}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 55%,#2b9fe0);
+  border-radius:26px;color:#fff;padding:3rem 2rem;text-align:center;position:relative;overflow:hidden;
+}
+.cta h2{color:#fff}
+.cta p{color:#e6eeff;max-width:40rem;margin:0 auto 1.6rem}
+.cta .btns{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+.cta .btn-white{background:#fff;color:var(--brand-deep)}
+.cta .btn-white:hover{background:#eef3ff;color:var(--brand-deep)}
+.cta .btn-line{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.cta .btn-line:hover{background:rgba(255,255,255,.14);color:#fff}
+
+/* Footer */
+footer.site{background:#101625;color:#c6cee2;padding:3.4rem 0 1.6rem;margin-top:3rem}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem}
+footer.site h4{color:#fff;font-size:.98rem;margin:0 0 .9rem}
+footer.site a{color:#c6cee2;font-size:.9rem;display:block;padding:.22rem 0}
+footer.site a:hover{color:#fff}
+footer.site p{font-size:.9rem;color:#98a3bd;margin:.5rem 0 0}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#8a95b0;
+}
+.foot-tools{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}
+.mini-btn{
+  background:rgba(255,255,255,.08);color:#dbe3f5;border:1px solid rgba(255,255,255,.16);
+  border-radius:999px;padding:.34rem .9rem;font-size:.8rem;font-weight:600;transition:.18s;
+}
+.mini-btn:hover{background:rgba(255,255,255,.18);color:#fff}
+.mini-btn.done{background:var(--accent);border-color:var(--accent);color:#06301f}
+
+/* Back to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:48px;height:48px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;box-shadow:0 10px 24px rgba(47,107,255,.4);
+  font-size:1.1rem;display:grid;place-items:center;opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#101625;color:#fff;padding:.7rem 1.25rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:.28s;z-index:90;box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2.2rem}
+  .hero-visual{order:-1}
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .res-grid{grid-template-columns:repeat(2,1fr)}
+  .news-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-actions .btn-ghost{display:none}
+  .burger{display:inline-flex}
+  nav.main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:.8rem 4vw 1.2rem;
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.2rem}
+  nav.main-nav a{display:block;padding:.7rem .2rem;border-bottom:1px solid var(--line);border-radius:0}
+  .hero{padding:2.6rem 0 3rem}
+  .hero-stats{gap:1.5rem}
+  section{padding:3rem 0}
+  .res-grid{grid-template-columns:1fr}
+  .feature-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .badge-a{left:0;bottom:-10px}
+  .cta{padding:2.2rem 1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="figam网页中文版 首页">
+      <span class="mark" aria-hidden="true">fi</span>figam网页中文版
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#features">中文界面</a></li>
+        <li><a href="#resources">资源库</a></li>
+        <li><a href="#workflow">协作流程</a></li>
+        <li><a href="#news">最新资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-ghost" href="#resources">免费体验</a>
+      <a class="btn btn-primary" href="#cta">立即开始</a>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">🧩 浏览器即用 · 中文界面</span>
+        <h1 id="heroTitle">figam网页中文版，让<em>界面设计</em>与协作评审在一个窗口完成</h1>
+        <p class="lead">figam网页中文版把界面设计、原型连线、素材管理与多人评审整合在浏览器中。打开链接即可编辑，中文菜单与中文文档让新成员三分钟上手，团队不再为软件安装和语言切换消耗时间。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#resources">浏览中文模板资源</a>
+          <a class="btn btn-ghost" href="#workflow">查看协作流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>3 分钟</b><span>新成员上手时间</span></div>
+          <div><b>40+</b><span>中文界面常用模板</span></div>
+          <div><b>0 安装</b><span>浏览器直接运行</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=1000&q=80" alt="figam网页中文版的设计画布界面，显示中文菜单与多人实时协作光标" loading="eager" width="1000" height="625">
+        </div>
+        <div class="badge-float badge-a"><span class="dot"></span>中文菜单已启用</div>
+        <div class="badge-float badge-b"><span class="dot"></span>3 人正在编辑</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" aria-labelledby="featuresTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Core Strength</span>
+        <h2 id="featuresTitle">figam网页中文版的四项核心能力</h2>
+        <p>从第一张画板到最终交付，figam网页中文版把高频操作收敛成中文用户熟悉的路径，减少学习成本，也减少团队内部的沟通摩擦。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="card">
+          <div class="ico" aria-hidden="true">🈶</div>
+          <h3>全中文操作界面</h3>
+          <p>属性面板、图层命名、批注、版本历史均以中文呈现，设计师与产品经理使用同一套术语，评审时不必反复翻译图层层级。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>浏览器内实时编辑</h3>
+          <p>无需下载客户端，链接打开即进入画布。同事在另一台设备修改文字，你的屏幕同步刷新，光标位置与选中对象一目了然。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🔗</div>
+          <h3>原型连线与走查</h3>
+          <p>拖出连线即可把页面串成可点击原型，走查时直接在预览窗口切换交互态，发现问题当场在对应位置留下中文批注。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📦</div>
+          <h3>组件库与资源复用</h3>
+          <p>把按钮、表单、导航沉淀为团队组件，修改母版即全局生效，交付时的状态说明与技术标注同样保持中文可读。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🗂️</div>
+          <h3>权限与版本留痕</h3>
+          <p>按项目分配查看、评论、编辑权限，历史版本可回溯到任意节点，误删图层也能在数秒内恢复。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📱</div>
+          <h3>响应式预览</h3>
+          <p>同一画板按手机、平板、桌面三种宽度预览，栅格与字号随断点变化，方便检查中文长文案在窄屏下的换行表现。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resources filter -->
+  <section id="resources" aria-labelledby="resTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Template Library</span>
+        <h2 id="resTitle">中文模板与资源，按场景快速检索</h2>
+        <p>下列资源均以 figam网页中文版的组件规范整理，输入关键词或切换分类即可实时筛选，点击爱心可收藏到个人清单。</p>
+      </div>
+      <div class="panel">
+        <div class="tools">
+          <div class="search-field">
+            <input type="search" id="searchInput" placeholder="搜索模板，例如：登录、表单、详情页" aria-label="搜索模板资源">
+          </div>
+          <div class="chips" id="chips" role="group" aria-label="分类筛选">
+            <button class="chip active" data-cat="all" aria-pressed="true">全部</button>
+            <button class="chip" data-cat="mobile" aria-pressed="false">移动端</button>
+            <button class="chip" data-cat="web" aria-pressed="false">网页端</button>
+            <button class="chip" data-cat="form" aria-pressed="false">表单</button>
+            <button class="chip" data-cat="doc" aria-pressed="false">文档标注</button>
+          </div>
+        </div>
+        <div class="res-grid" id="resGrid">
+          <article class="res-item" data-cat="mobile" data-key="登录 注册 手机 验证码 移动端">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=80" alt="figam网页中文版移动端登录与验证码页面模板预览" loading="lazy"></div>
+            <div class="body">
+              <span class="cat">移动端</span>
+              <h3>登录与验证码流程</h3>
+              <p>覆盖手机号输入、验证码倒计时、错误提示三种状态，中文文案长度已按常见机型校对。</p>
+              <div class="meta">
+                <button class="like" aria-pressed="false" data-count="128"><span aria-hidden="true">♥</span> <span class="num">128</span></button>
+                <span>v2.4 更新</span>
+              </div>
+            </div>
+          </article>
+          <article class="res-item" data-cat="web" data-key="后台 仪表盘 数据 网页端 表格">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="figam网页中文版网页端数据仪表盘模板，含表格与图表组件" loading="lazy"></div>
+            <div class="body">
+              <span class="cat">网页端</span>
+              <h3>数据仪表盘基础套件</h3>
+              <p>侧边导航、筛选栏、数据表格与图表卡片组合，栅格随桌面宽度自适应伸缩。</p>
+              <div class="meta">
+                <button class="like" aria-pressed="false" data-count="96"><span aria-hidden="true">♥</span> <span class="num">96</span></button>
+                <span>v1.9 更新</span>
+              </div>
+            </div>
+          </article>
+          <article class="res-item" data-cat="form" data-key="表单 输入 校验 多步 中文">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80" alt="figam网页中文版多步骤表单模板，展示输入框与校验提示" loading="lazy"></div>
+            <div class="body">
+              <span class="cat">表单</span>
+              <h3>多步骤信息采集表单</h3>
+              <p>分步进度条、必填校验、提交成功页完整串联，适合报名与入驻类业务流。</p>
+              <div class="meta">
+                <button class="like" aria-pressed="false" data-count="74"><span aria-hidden="true">♥</span> <span class="num">74</span></button>
+                <span>v3.1 更新</span>
+              </div>
+            </div>
+          </article>
+          <article class="res-item" data-cat="doc" data-key="标注 文档 交付 规范 说明">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80" alt="figam网页中文版设计交付标注文档模板，含间距与字号说明" loading="lazy"></div>
+            <div class="body">
+              <span class="cat">文档标注</span>
+              <h3>交付标注与规范说明页</h3>
+              <p>把间距、字号、颜色与交互状态写入中文注释，研发可直接对照实现，减少口头沟通。</p>
+              <div class="meta">
+                <button class="like" aria-pressed="false" data-count="61"><span aria-hidden="true">♥</span> <span class="num">61</span></button>
+                <span>v1.5 更新</span>
+              </div>
+            </div>
+          </article>
+          <article class="res-item" data-cat="mobile" data-key="详情 商品 卡片 图片 移动端">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80" alt="figam网页中文版商品详情页模板，展示大图与价格信息区" loading="lazy"></div>
+            <div class="body">
+              <span class="cat">移动端</span>
+              <h3>商品详情页骨架</h3>
+              <p>大图轮播、规格选择、价格与优惠说明分层排布，长标题截断规则已内置。</p>
+              <div class="meta">
+                <button class="like" aria-pressed="false" data-count="88"><span aria-hidden="true">♥</span> <span class="num">88</span></button>
+                <span>v2.2 更新</span>
+              </div>
+            </div>
+          </article>
+          <article class="res-item" data-cat="web" data-key="官网 落地页 品牌 网页端 首屏">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=800&q=80" alt="figam网页中文版品牌官网落地页模板，展示首屏与内容区块" loading="lazy"></div>
+            <div class="body">
+              <span class="cat">网页端</span>
+              <h3>品牌官网落地页</h3>
+              <p>首屏、优势、案例与联系表单四个区块，中文排版行距与字重组合可直接沿用。</p>
+              <div class="meta">
+                <button class="like" aria-pressed="false" data-count="112"><span aria-hidden="true">♥</span> <span class="num">112</span></button>
+                <span>v2.8 更新</span>
+              </div>
+            </div>
+          </article>
+        </div>
+        <p class="empty" id="emptyTip" hidden>没有匹配的模板，试试「表单」「详情页」等其他关键词。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Workflow -->
+  <section id="workflow" aria-labelledby="flowTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">How It Works</span>
+        <h2 id="flowTitle">四步完成一次对外评审</h2>
+        <p>figam网页中文版把评审拆成可追踪的四个阶段，每一步都留有中文记录，方便会后复盘与任务分派。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>导入或新建画板</h3>
+          <p>从本地文件导入已有稿件，或直接新建画板，中文图层命名规范自动提示。</p>
+        </article>
+        <article class="step">
+          <h3>连线出可点击原型</h3>
+          <p>拖拽建立页面跳转与弹层关系，模拟真实操作路径，提前暴露流程断点。</p>
+        </article>
+        <article class="step">
+          <h3>邀请成员进入批注</h3>
+          <p>一条链接即可邀请产品、研发与市场同事，每人以自己的身份留下中文评论。</p>
+        </article>
+        <article class="step">
+          <h3>确认版本并归档交付</h3>
+          <p>锁定评审版本，导出标注说明与切图清单，历史记录随时回溯。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Insight &amp; News</span>
+        <h2 id="newsTitle">关于 figam网页中文版 的近期动态与观察</h2>
+        <p>来自团队实践与用户反馈的整理，涉及中文界面体验、协作效率与设计交付的日常问题。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-main">
+          <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1000&q=80" alt="figam网页中文版团队成员在浏览器中共同评审界面设计" loading="lazy">
+          <div class="pad">
+            <time datetime="2026-12-18">2026年12月18日</time>
+            <h3>中文界面不是翻译，而是一次信息重排</h3>
+            <p>设计工具里最常见的争议，往往来自术语不统一：同一个层级被叫成「分组」「容器」「画框」。figam网页中文版在本地化过程中重新梳理了图层与属性的中文名称，把高频操作放到属性面板上半区，把低频开关收进二级菜单。根据内部试用数据，新成员完成第一张完整画板的时间从平均九分钟缩短到三分钟以内。</p>
+            <div class="news-meta">
+              <button class="like" id="newsLike" aria-pressed="false" data-count="246"><span aria-hidden="true">♥</span> <span class="num">246</span></button>
+              <span>作者：产品体验组</span>
+              <span>阅读约 4 分钟</span>
+            </div>
+          </div>
+        </article>
+        <div class="news-list">
+          <article class="news-item">
+            <time datetime="2026-12-10">2026年12月10日</time>
+            <h3>协作原型如何减少返工</h3>
+            <p>把交互状态写进原型连线后，研发在走查阶段提出的疑问平均减少三成，评审会议时长也随之缩短。</p>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-05-26">2026年5月26日</time>
+            <h3>组件库的更新节奏与版本纪律</h3>
+            <p>母版改动会牵动大量下游页面，团队约定每周集中发布一次组件版本，并保留中文变更说明。</p>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-02-14">2026年2月14日</time>
+            <h3>长文案在窄屏下的排版处理</h3>
+            <p>中文标题与英文标题的换行逻辑差异明显，预览窄屏时优先检查行高与截断位置，避免出现孤字行。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">常见问题解答</h2>
+        <p>关于 figam网页中文版 的使用方式、协作权限与数据管理，这里汇总了被问到最多的几个问题。</p>
+      </div>
+      <div class="faq">
+        <details class="q" open>
+          <summary>figam网页中文版需要下载安装吗？</summary>
+          <div class="a">不需要。它是基于浏览器的在线设计工具，打开链接即可进入画布，主流的桌面与移动浏览器都可以访问，无需为每次系统升级重新安装。</div>
+        </details>
+        <details class="q">
+          <summary>中文界面下，图层与组件命名有规范建议吗？</summary>
+          <div class="a">建议按「模块-元素-状态」的中文顺序命名，例如「列表-卡片-默认态」。中文命名便于非设计岗位的同事在评审时直接搜索与定位，也减少交付说明里的来回确认。</div>
+        </details>
+        <details class="q">
+          <summary>多人同时编辑会互相覆盖吗？</summary>
+          <div class="a">不会。figam网页中文版采用实时协作机制，不同成员修改不同图层互不干扰，冲突时会保留双方内容并提示确认，历史版本也可以逐条回溯。</div>
+        </details>
+        <details class="q">
+          <summary>原型可以分享给外部客户查看吗？</summary>
+          <div class="a">可以。在分享设置里为链接指定「仅查看」权限，客户打开后能在浏览器中点击走查完整流程，并直接在页面上留下中文评论，无需注册账号。</div>
+        </details>
+        <details class="q">
+          <summary>模板资源是怎么筛选的？</summary>
+          <div class="a">本页资源库支持关键词搜索与分类切换，输入「登录」「表单」等词即可实时过滤，分类按钮与搜索条件可以叠加使用，结果会即时更新。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="cta" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="ctaTitle">现在就开始你的第一张中文画板</h2>
+        <p>无需安装、无需付费即可体验 figam网页中文版 的完整编辑与协作能力，把界面设计、原型走查与团队评审放进同一条链接里。</p>
+        <div class="btns">
+          <a class="btn btn-white" href="#resources">查看中文模板</a>
+          <a class="btn btn-line" href="#faq">先读常见问题</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>figam网页中文版</h4>
+        <p>浏览器内的界面设计与协作原型体验站，专注中文界面的可用性与团队协作效率，内容持续更新。</p>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <a href="#features">中文界面能力</a>
+        <a href="#resources">模板资源库</a>
+        <a href="#workflow">四步协作流程</a>
+        <a href="#news">最新资讯</a>
+      </div>
+      <div>
+        <h4>使用帮助</h4>
+        <a href="#faq">常见问题解答</a>
+        <a href="#cta">开始使用指引</a>
+        <a href="#resources">模板搜索技巧</a>
+        <a href="#top">返回页面顶部</a>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <a href="mailto:hello@figam-cn.example">hello@figam-cn.example</a>
+        <a href="#faq">提交使用反馈</a>
+        <p>工作时间 9:00–18:00</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 figam网页中文版 · 本站为中文体验展示页面</span>
+      <div class="foot-tools">
+        <button class="mini-btn" id="copyLink">复制本页链接</button>
+        <button class="mini-btn" id="shareBtn">分享给同事</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"figam网页中文版",
+  "alternateName":"figam中文版在线设计",
+  "url":"https://www.figam-cn.example/",
+  "description":"figam网页中文版是在线界面设计与协作原型工具的中文体验站，提供免费试用、中文界面说明与设计资源整理。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"figam网页中文版",
+    "email":"hello@figam-cn.example"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.figam-cn.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 筛选 + 搜索 */
+  var grid = document.getElementById('resGrid');
+  var items = Array.prototype.slice.call(grid.querySelectorAll('.res-item'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(el){
+      var catOk = (activeCat === 'all') || (el.dataset.cat === activeCat);
+      var text = (el.dataset.key + ' ' + el.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) > -1;
+      var show = catOk && qOk;
+      el.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.like');
+    if(!btn) return;
+    var numEl = btn.querySelector('.num');
+    if(!numEl) return;
+    var base = parseInt(btn.dataset.count, 10) || 0;
+    var pressed = btn.getAttribute('aria-pressed') === 'true';
+    if(pressed){
+      btn.setAttribute('aria-pressed','false');
+      numEl.textContent = base;
+    } else {
+      btn.setAttribute('aria-pressed','true');
+      numEl.textContent = base + 1;
+      toast('已收藏到你的清单');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){
+      copyBtn.classList.add('done');
+      copyBtn.textContent = '已复制链接';
+      toast('链接已复制，可粘贴给同事');
+      setTimeout(function(){
+        copyBtn.classList.remove('done');
+        copyBtn.textContent = '复制本页链接';
+      }, 2000);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){ toast('复制失败，请手动复制地址栏'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch(err){ toast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({ title: document.title, url: url }).catch(function(){});
+    } else {
+      toast('请复制页面链接后发送给同事，一起评审画板');
+    }
+  });
+
+  /* 导航高亮 */
+  var sections = ['features','resources','workflow','news','faq'];
+  var links = {};
+  sections.forEach(function(id){
+    var a = document.querySelector('.main-nav a[href="#' + id + '"]');
+    if(a) links[id] = a;
+  });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          Object.keys(links).forEach(function(k){ links[k].classList.remove('active'); });
+          var id = entry.target.id;
+          if(links[id]) links[id].classList.add('active');
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) io.observe(el);
+    });
+  }
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
